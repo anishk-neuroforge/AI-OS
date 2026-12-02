@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AI OS</string>
+    <string name="notification_service_name">AI OS live context</string>
+</resources>
